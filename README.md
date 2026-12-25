@@ -33,14 +33,14 @@ The files are written in plain language on purpose. The technical detail Claude 
 
 ## Off-site ads: the "Offsite Restore Model DEMO"
 
-**What it counts:** units bought on Amazon within 14 days after someone clicked an off-site ad (including other products from the same brand). It counts the same way Amazon's own ads reports do, so off-site and on-site ROAS can sit side by side. It includes people who would have bought anyway, so it is shown on its own next to the four revenue parts, never added into them.
+**What it counts:** units bought on Amazon within 14 days after someone clicked an off-site ad (including other products from the same brand). It counts the same way Amazon's own ads reports do. It includes people who would have bought anyway, so it is shown on its own next to the four revenue parts, never added into them.
 
 **Why it:**
-- Tested at scale, with the scores published.
+- Tested at scale on simulated shops, with the scores published.
 - Works for any brand.
 - Counts the same way as Amazon's own ads reports.
 
-**Accuracy:** "right" means the estimate lands within 25% above or below the true answer; if the true answer is 100 units, 75 to 125 counts as right. On two batches of simulated shops (1,500 shops, 4,059 markets in total), one batch got 41% of markets right and the other 33%: about 3 or 4 markets in 10. So far it has been tested only on simulated data, with no check against a real ad account yet. The DEMO does only the first step of the full model; the full model (not public) scored 62% to 70% on the same two tests.
+**Accuracy:** "right" means the estimate lands within 25% above or below the true answer; if the true answer is 100 units, 75 to 125 counts as right. On the same simulated test (1,500 simulated shops, 3,480 questions, each with a known answer), taking Amazon's own number as is gets 2 in 10 right and the DEMO gets 4. One question is one market of one shop. The DEMO is a very early, simplified version; the full model is not public and gets 7 to 8 in 10 right on the same test. So far everything has been tested only on simulated data, with no check against a real ad account yet.
 
 **How to use it:** this repository doesn't contain the DEMO's files. Download them from the [DEMO repository](https://github.com/kevin-amzdata/offsite-restore-model-demo), upload `demo.py`, `rates_demo.csv`, its README, and your own `campaigns.csv` and `daily.csv` to the same Project, then ask Claude to run it following the DEMO's README. Step by step in `05-m4-off-site-impact.md` section 3.
 

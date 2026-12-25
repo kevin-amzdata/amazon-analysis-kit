@@ -202,7 +202,7 @@
 
 **One sentence:** think ahead about what readers will ask.
 
-**Example:** "Q: Where does the 1.9 off-site ROAS come from? A: it comes from the Offsite Restore Model DEMO: sales from units bought on Amazon within 14 days of a Google ad click, divided by spend. How we know: Google clicks that reached Amazon × the search ad benchmark × average price per unit. Ruled out: nothing; the DEMO makes no adjustments. Not ruled out yet: people who would have bought anyway, so it can't be added to the four revenue parts; accuracy is about 3 or 4 markets in 10, tested on simulated data only."
+**Example:** "Q: Where does the 1.9 off-site ROAS come from? A: it comes from the Offsite Restore Model DEMO: sales from units bought on Amazon within 14 days of a Google ad click, divided by spend. How we know: Google clicks that reached Amazon × the search ad benchmark × average price per unit. Ruled out: nothing; the DEMO gives only a rough estimate. Not ruled out yet: people who would have bought anyway, so it can't be added to the four revenue parts; accuracy is 4 in 10 right on a simulated test, tested on simulated data only."
 
 **Each question has five parts:** the likely question, a one-sentence answer, how we know, what was ruled out, what wasn't (with the most likely direction).
 

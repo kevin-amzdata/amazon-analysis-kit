@@ -1,7 +1,7 @@
 # Module 4: Off-site ads (counted with the "Offsite Restore Model DEMO")
 
 > **Written for Claude to follow, and for people to understand.** Follow `01-core-rules.md`; terms are in `glossary.md`.
-> **When to use:** the user wants to know what off-site ads (Google, Meta, X, YouTube and the like) brought to Amazon.
+> **When to use:** the user wants to know what off-site ads (Facebook, Google, YouTube, TikTok and the like) brought to Amazon.
 > **Method:** off-site is counted with the public "[Offsite Restore Model DEMO](https://github.com/kevin-amzdata/offsite-restore-model-demo)". The result sits next to the four-part revenue split (module 1 section 12) in its own table. It is never added into the four parts.
 > **How to read:** each section opens with one sentence; most then give an example, followed by the rules. Boxes titled "Details for Claude" can be skipped by people. Claude must follow them.
 
@@ -14,28 +14,28 @@
 **Example:** a search ad links straight to Amazon and gets 1,000 clicks. The benchmark for search ads linking straight to Amazon is "about 3.61 units per 100 clicks to Amazon", so the DEMO estimates 36.1 units.
 
 **Rules:**
-- **Counted:** the advertised products, plus other products from the same brand bought along with them. This matches how Amazon's own ads reports count, so off-site and on-site ROAS can sit side by side.
+- **Counted:** the advertised products, plus other products from the same brand bought along with them. This matches how Amazon's own ads reports count.
 - **Not counted:** people who would have bought anyway are not taken out. So this number is not the "extra" sales the ads created, and it can't be added to the four revenue parts.
 - **Market totals only:** one row per market, no per-campaign numbers.
 
 **Why the DEMO:**
-- Tested at scale, with the scores published.
+- Tested at scale on simulated shops, with the scores published.
 - Works for any brand.
 - Counts the same way as Amazon's own ads reports.
 
 ---
 
-## 2. Accuracy: about 3 or 4 markets in 10 are right
+## 2. Accuracy: 4 in 10 right on a simulated test
 
 **One sentence:** the DEMO gets the rough size, but it isn't accurate enough to make budget calls on its own.
 
 **What "right" means:** the estimate lands within 25% above or below the true answer. If the true answer is 100 units, an estimate from 75 to 125 counts as right.
 
 **Test scores:**
-- Tested on two batches of simulated shops: 1,500 shops and 4,059 markets in total.
-- One batch got 41% of markets right, the other 33%. That's about 3 or 4 markets in 10.
+- The test is 1,500 simulated shops with 3,480 questions. One question is one market of one shop, and each has a known answer.
+- Taking Amazon's own number as is gets 2 in 10 right; the DEMO gets 4.
 - So far it has been tested only on simulated data. There is no check against a real ad account yet.
-- The DEMO does only the first step of the full model. The full model (not public) scored 62% to 70% on the same two tests.
+- The DEMO is a very early, simplified version. The full model is not public; it gets 7 to 8 in 10 right on the same test.
 
 **The report always includes this accuracy note,** in plain words, next to the off-site numbers.
 
@@ -87,7 +87,7 @@ Off-site (DEMO estimate), shown on its own:
 | Campaign | Clicks to Amazon | Estimated units |
 |---|---|---|
 | Google search ad, links straight to Amazon | 21,000 | 758.1 |
-| Meta social ad, goes to own site, then a button | 4,500 | 218.7 |
+| Facebook social ad, goes to own site, then a button | 4,500 | 218.7 |
 | Market total | 25,500 | 976.8 |
 
 Average price per unit 100, estimated sales 97,680. Off-site spend 51,000, ROAS 1.92, ACOS 52.2%.
@@ -111,10 +111,10 @@ Under the table, write three sentences:
 **One sentence:** the DEMO number answers "how much did people brought by off-site ads buy on Amazon", not "how much less would we sell without off-site ads".
 
 **Rules:**
-- Off-site ROAS can be compared with ROAS from Amazon's own ads reports. Both count the same way.
+- Off-site ROAS counts the same way as Amazon's own ads reports, but the DEMO is a rough estimate. Don't use it to conclude whether off-site or on-site pays off better.
 - Off-site is not one of the four revenue parts. So orders from people who clicked an off-site ad, organic orders that off-site ads set off, and people who saw an ad and came back on their own all land in "unallocated". Never use the DEMO number to explain, offset or split unallocated.
 - When giving a break-even margin, follow core rules section 7. Say that the sales in it are the DEMO's estimate and include people who would have bought anyway, so the margin really needed to break even may be higher.
-- About 3 or 4 markets in 10 are right. Good for the rough size and for which markets are roughly higher or lower. Not good enough on its own for scaling up, cutting or stopping.
+- It gets 4 in 10 right on a simulated test. Good for the rough size and for which markets are roughly higher or lower. Not good enough on its own for scaling up, cutting or stopping.
 - Markets or periods with a structural flag (Buy Box, stockout, new product): calculate and list them, but no efficiency conclusion (core rules section 6).
 
 ---
