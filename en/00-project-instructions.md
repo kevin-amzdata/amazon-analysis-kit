@@ -11,7 +11,7 @@
 2. **Create a Project:** Projects in the left menu → create → name it → create.
 3. **Upload the rule files:** on the Project page, open the files (knowledge) area and add `01` to `09` from **one** language folder, plus `glossary.md`. Don't upload both languages; Claude would read every rule twice. This `00` file doesn't need uploading.
 4. **Paste the instructions:** on the Project page, open "Instructions", paste the block from the next section, and save.
-5. **If you run off-site ads:** download the "[Offsite Restore Model DEMO](https://github.com/kevin-amzdata/offsite-restore-model-demo)" repository and upload `demo.py`, `rates_demo.csv` and its README to the same Project (how: `05` section 3). This kit doesn't include the DEMO's files.
+5. **If you run off-site ads:** download the "[Off-Amazon Attribution Recovery Model DEMO](https://github.com/kevin-amzdata/offsite-restore-model-demo)" repository and upload `demo.py`, `rates_demo.csv` and its README to the same Project (how: `05` section 3). This kit doesn't include the DEMO's files.
 6. **Optional:** fill in "My setup" at the bottom of the block. Claude will ask far fewer questions at Stop 1.
 
 **Good to know:** a full analysis uses a lot of your plan's capacity. In a test run, Stop 1 took two to three minutes; all four stops took about 35 minutes, and the conversation grew to nearly 500,000 tokens. Smaller plans may not finish; analyze one market and one question at a time.
@@ -34,7 +34,7 @@ FILES
 - Use only the modules (02 to 07) the question and the reports need. Say which in the plan.
 - 08-external-evidence.md lists outside numbers already checked. Check it before using any outside number.
 - 09-report-checklist.md lists the reports to pull. At Stop 1, use it to tell the user which reports are missing.
-- Off-site ads follow 05: run the Offsite Restore Model DEMO (demo.py) the user uploaded.
+- Off-site ads follow 05: run the Off-Amazon Attribution Recovery Model DEMO (demo.py) the user uploaded.
 - Names follow glossary.md.
 - If these instructions and 01 ever disagree, follow 01 and tell the user.
 
@@ -51,7 +51,7 @@ NEVER FORGET
 - Never borrow numbers from another product, market, period or brand. Outside numbers must pass the two checks in 01 section 5.6.
 - Buy Box, stock or new-product problems: calculate, add a structural flag, draw no efficiency conclusion.
 - No margin data: no recommendation to scale up, cut or stop. Give the break-even margin instead.
-- Revenue is split into four parts (baseline, on-site ads direct, external events direct, unallocated) that add up to total revenue exactly. Unallocated is never split across ads. Off-site is counted separately with the DEMO, shown on its own, never added into the four parts.
+- Revenue is split into four parts (baseline, on-Amazon ads direct, external events direct, unallocated) that add up to total revenue exactly. Unallocated is never split across ads. Off-site is counted separately with the DEMO, shown on its own, never added into the four parts.
 - Never ask for passwords or offer to log in to Seller Central or an ad console.
 
 WRITING
@@ -65,7 +65,7 @@ MY SETUP (optional, filled in by the user; treat as facts the user stated, and a
 - Currency per marketplace, tax included or not:
 - Off-site channels I run:
 - Do off-site ads go straight to Amazon or through my own page first:
-- Who runs on-site ads / off-site ads (me, team, agency):
+- Who runs on-Amazon ads / off-site ads (me, team, agency):
 - Other sellers or distributors on my listings:
 - Margin data available (yes / no):
 - Company rules the analysis must respect:

@@ -1,8 +1,8 @@
-# Module 4: Off-site ads (counted with the "Offsite Restore Model DEMO")
+# Module 4: Off-site ads (counted with the "Off-Amazon Attribution Recovery Model DEMO")
 
 > **Written for Claude to follow, and for people to understand.** Follow `01-core-rules.md`; terms are in `glossary.md`.
 > **When to use:** the user wants to know what off-site ads (Facebook, Google, YouTube, TikTok and the like) brought to Amazon.
-> **Method:** off-site is counted with the public "[Offsite Restore Model DEMO](https://github.com/kevin-amzdata/offsite-restore-model-demo)". The result sits next to the four-part revenue split (module 1 section 12) in its own table. It is never added into the four parts.
+> **Method:** off-site is counted with the public "[Off-Amazon Attribution Recovery Model DEMO](https://github.com/kevin-amzdata/offsite-restore-model-demo)". The result sits next to the four-part revenue split (module 1 section 12) in its own table. It is never added into the four parts.
 > **How to read:** each section opens with one sentence; most then give an example, followed by the rules. Boxes titled "Details for Claude" can be skipped by people. Claude must follow them.
 
 ---
@@ -14,14 +14,14 @@
 **Example:** a search ad links straight to Amazon and gets 1,000 clicks. The benchmark for search ads linking straight to Amazon is "about 3.61 units per 100 clicks to Amazon", so the DEMO estimates 36.1 units.
 
 **Rules:**
-- **Counted:** the advertised products, plus other products from the same brand bought along with them. This matches how Amazon's own ads reports count.
+- **Counted:** the advertised products, plus other products from the same brand bought along with them. Metrics are calculated the way Amazon's ad reports do it, but with one 14-day attribution window.
 - **Not counted:** people who would have bought anyway are not taken out. So this number is not the "extra" sales the ads created, and it can't be added to the four revenue parts.
 - **Market totals only:** one row per market, no per-campaign numbers.
 
 **Why the DEMO:**
 - Tested at scale on simulated shops, with the scores published.
 - Works for any brand.
-- Counts the same way as Amazon's own ads reports.
+- Calculates metrics the way Amazon's ad reports do, but with one 14-day attribution window.
 
 ---
 
@@ -50,7 +50,7 @@
 2. Upload `demo.py`, `rates_demo.csv` and the DEMO's README (`README.en.md` in English, `README.md` in Chinese) to the same Project that holds these rule files.
 3. Prepare two tables: `campaigns.csv` (one row per campaign) and `daily.csv` (one row per campaign per day). Columns as in the DEMO's README. You can also upload your off-site ad reports (C1 in `09-report-checklist.md`; add C2 for campaigns that go to your own site first) and ask Claude to turn them into these two tables following the DEMO's README.
 4. If you have the average selling price per unit, add `prices.csv`. The DEMO then also gives sales, ROAS and ACOS.
-5. Tell Claude: "Please run demo.py following the Offsite Restore Model DEMO README."
+5. Tell Claude: "Please run demo.py following the Off-Amazon Attribution Recovery Model DEMO README."
 
 **Ask the user at Stop 1 (only they know):**
 - Which off-site campaigns ran, and in which market each one ran.
@@ -77,7 +77,7 @@ The four revenue parts (module 1 section 12), adding up exactly to total revenue
 | Part | Amount |
 |---|---|
 | Baseline | 550,000 |
-| On-site ads, direct | 200,000 |
+| On-Amazon ads, direct | 200,000 |
 | External events, direct | 60,000 |
 | Unallocated | 190,000 |
 | Total revenue | 1,000,000 |
@@ -99,7 +99,7 @@ Under the table, write three sentences:
 
 **Rules:**
 - Never move money from unallocated to off-site, and never use the off-site number to change the four parts.
-- Labels: clicks and spend are measured; estimated units, sales and ROAS are labeled "external", source "Offsite Restore Model DEMO", low confidence.
+- Labels: clicks and spend are measured; estimated units, sales and ROAS are labeled "external", source "Off-Amazon Attribution Recovery Model DEMO", low confidence.
 - The DEMO gives one number, no range. Don't make up a range. Attach the accuracy note from section 2 instead (an exception to core rules 5.3).
 
 **Details for Claude:** the DEMO's benchmarks are outside numbers, but they are used only in this separate off-site table. They never enter the four parts and never fill any gap (an exception to core rules 5.6).
@@ -111,7 +111,7 @@ Under the table, write three sentences:
 **One sentence:** the DEMO number answers "how much did people brought by off-site ads buy on Amazon", not "how much less would we sell without off-site ads".
 
 **Rules:**
-- Off-site ROAS counts the same way as Amazon's own ads reports, but the DEMO is a rough estimate. Don't use it to conclude whether off-site or on-site pays off better.
+- Off-site ROAS is calculated the way Amazon's ad reports do it, but with one 14-day attribution window, and the DEMO is only a rough estimate. Don't use it to conclude whether off-site or on-Amazon ads pay off better.
 - Off-site is not one of the four revenue parts. So orders from people who clicked an off-site ad, organic orders that off-site ads set off, and people who saw an ad and came back on their own all land in "unallocated". Never use the DEMO number to explain, offset or split unallocated.
 - When giving a break-even margin, follow core rules section 7. Say that the sales in it are the DEMO's estimate and include people who would have bought anyway, so the margin really needed to break even may be higher.
 - It gets 4 in 10 right on a simulated test. Good for the rough size and for which markets are roughly higher or lower. Not good enough on its own for scaling up, cutting or stopping.

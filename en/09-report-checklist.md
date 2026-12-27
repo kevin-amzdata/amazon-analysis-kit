@@ -13,7 +13,7 @@
 | You want to know | Must have | Nice to have |
 |---|---|---|
 | Why revenue changed, the four-part revenue split | A1, A2, B1 | A3, B3, C3 |
-| How on-site ads are doing | A1, B1, B2 | B3, A4 |
+| How on-Amazon ads are doing | A1, B1, B2 | B3, A4 |
 | What off-site ads brought to Amazon (counted with the DEMO) | C1; plus C2 for campaigns that go to your own site first | A2 (to work out the average price per unit) |
 | The next 13 weeks | Everything you used from the rows above | The same reports for the same weeks last year |
 

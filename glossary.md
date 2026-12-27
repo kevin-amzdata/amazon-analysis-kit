@@ -11,7 +11,7 @@ Total revenue is split into four parts. The four parts must add up to total reve
 | English | 繁中 | Plain meaning / 白話 |
 |---|---|---|
 | Baseline | 常態基線 | What you'd sell anyway with your normal ads and the people who find you on their own. 照平常那樣投廣告、平常那樣有人自己搜進來，本來就會賣掉的量。 |
-| On-site ads, direct | 站內廣告直接 | Bought after clicking an Amazon ad, minus people who would have bought anyway. 點了 Amazon 站內廣告買的，已經扣掉本來就會買的人。 |
+| On-Amazon ads, direct | 站內廣告直接 | Bought after clicking an Amazon ad, minus people who would have bought anyway. 點了 Amazon 站內廣告買的，已經扣掉本來就會買的人。 |
 | External events, direct | 外部事件直接 | Sales caused by something other than ads, e.g. a big sale, a viral post, a stockout. Can be negative. 廣告以外的事情帶來的銷售，例如大促、爆紅貼文、缺貨。可以是負的。 |
 | Unallocated | 未分配 | What's left after the three parts above. There is no reliable way yet to split it across ads. 扣掉上面三塊之後剩下的。目前沒有可靠的方法把它分給各廣告。 |
 
@@ -21,8 +21,8 @@ Total revenue is split into four parts. The four parts must add up to total reve
 |---|---|---|
 | Sum check | 加總檢查 | The four parts must equal total revenue, to the cent. 四塊加起來要等於總營收，差一塊錢都不行。 |
 | Brand-ad cannibalization | 搶自然 | A brand ad gets credit for someone who would have bought anyway. 客人本來就會買，卻被品牌詞廣告記成廣告訂單。 |
-| Overlap | 重疊 | The same order counted both in on-site ad reports and in the off-site DEMO estimate. 同一張訂單同時被站內廣告報表和站外 DEMO 版算到。 |
-| Harvest | 收割 | Someone clicks an off-site ad and doesn't buy. Later they search your brand on Amazon and buy through your brand ad. The demand came from off-site; on-site got the credit. Written as an observation only. 客人從站外點進來沒買，後來自己在 Amazon 搜品牌名，點了你的品牌詞廣告才買。需求是站外帶來的，功勞記在站內。只寫成觀察。 |
+| Overlap | 重疊 | The same order counted both in on-Amazon ad reports and in the off-site DEMO estimate. 同一張訂單同時被站內廣告報表和站外 DEMO 版算到。 |
+| Harvest | 收割 | Someone clicks an off-site ad and doesn't buy. Later they search your brand on Amazon and buy through your brand ad. The demand came from off-site; on-Amazon ads got the credit. Written as an observation only. 客人從站外點進來沒買，後來自己在 Amazon 搜品牌名，點了你的品牌詞廣告才買。需求是站外帶來的，功勞記在站內。只寫成觀察。 |
 | Halo orders | 光環訂單 | Click an ad for product A, buy product B from the same brand. 點了 A 商品的廣告，最後買了同品牌的 B 商品。 |
 | Tracker-working check | 追蹤工具有沒有在運作 | Before trusting a 0, check the tool was actually recording then. 讀到 0 的時候，先確認工具那時候真的有在記。 |
 | Unseen flow | 看不到的流向 | Sales your data can't see, e.g. orders another seller won on your listing. Never treated as 0. 資料看不到的銷售，例如同一個 listing 被其他賣家接走的訂單。不能當成 0。 |
@@ -31,7 +31,7 @@ Total revenue is split into four parts. The four parts must add up to total reve
 
 | English | 繁中 | Plain meaning / 白話 |
 |---|---|---|
-| Offsite Restore Model DEMO | 站外還原模型 DEMO 版 | The public tool this kit uses for off-site ads. It estimates units bought on Amazon within 14 days of an off-site ad click, including other products from the same brand, the same way Amazon's own ads reports count. Includes people who would have bought anyway. 這套方法算站外廣告用的公開工具。估計點了站外廣告後 14 天內在 Amazon 買的件數，含同品牌其他商品，算法跟 Amazon 站內廣告報表一樣。包含本來就會買的人。 |
+| Off-Amazon Attribution Recovery Model DEMO | 站外還原模型 DEMO 版 | The public tool this kit uses for off-site ads. It estimates units bought on Amazon within 14 days of an off-site ad click, including other products from the same brand. It calculates metrics the way Amazon's ad reports do, but with one 14-day attribution window. Includes people who would have bought anyway. 這套方法算站外廣告用的公開工具。估計點了站外廣告後 14 天內在 Amazon 買的件數，含同品牌其他商品。指標算法跟 Amazon 站內廣告報表一致，歸因窗口統一 14 天。包含本來就會買的人。 |
 | Clicks to Amazon | 點到 Amazon 的次數 | Ad clicks for ads that link straight to Amazon; clicks on the "Go to Amazon" button for ads that go to your own site first. 直接連到 Amazon 的廣告，就是廣告點擊；先到自己官網的廣告，就是官網上「前往 Amazon」按鈕被點的次數。 |
 | Benchmark | 行情 | Units sold per 100 clicks to Amazon, by ad category and landing. Search ad linking straight to Amazon: 3.61. 每 100 次點到 Amazon 大約賣幾件，依廣告類別和落地方式分。搜尋廣告直接連到 Amazon 是 3.61。 |
 | Bridge page | 中繼頁 | Your own page between the off-site ad and Amazon. People land there first, then click through to Amazon. 站外廣告先導到你自己的網頁，讓人再從那裡點去 Amazon，中間這一頁就是中繼頁。 |

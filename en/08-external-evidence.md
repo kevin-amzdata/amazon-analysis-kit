@@ -199,7 +199,7 @@ Items marked "disproved" can never take the third way.
 ### E14. Ads lift organic sales: mechanism evidence without numbers
 - **Content:**
   - (a) Amazon's help page lists "how often a product is purchased" as a ranking factor. It doesn't mention traffic source. Write that as "not mentioned", never as "denied".
-  - (b) Amazon Ads guides say more product page views "can help support organic rank" and that on-site ad traffic "helps lift organic rank". No numbers.
+  - (b) Amazon Ads guides say more product page views "can help support organic rank" and that on-Amazon ad traffic "helps lift organic rank". No numbers.
   - (c) An anonymous e-commerce platform experiment (*Management Science*, 2025): on-site ads take some business from organic results.
 - **Limit:** mechanism check only.
 - **Use:** explains why unallocated may contain organic orders set off by ads (module 1 section 15). Explanation only, never amounts.

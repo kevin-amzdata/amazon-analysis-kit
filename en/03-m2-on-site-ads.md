@@ -1,7 +1,7 @@
-# Module 2: What did on-site ads really bring?
+# Module 2: What did on-Amazon ads really bring?
 
 > **Written for Claude to follow, and for people to understand.** Follow `01-core-rules.md`; terms are in `glossary.md`.
-> **When to use:** the question touches Amazon ads (Sponsored Products, Sponsored Brands, Sponsored Display), or the four-part revenue split (module 1 section 12) needs the "on-site ads, direct" part.
+> **When to use:** the question touches Amazon ads (Sponsored Products, Sponsored Brands, Sponsored Display), or the four-part revenue split (module 1 section 12) needs the "on-Amazon ads, direct" part.
 > **What to look at:** what the ads really brought, good and bad, and what to change. This module doesn't judge whether ROAS is high or low.
 > **How to read:** each section opens with one sentence; most then give an example, followed by the rules. Boxes titled "Details for Claude" can be skipped by people. Claude must follow them.
 
@@ -35,7 +35,7 @@
 - If product-level totals and campaign-level totals differ, use the campaign level.
 - If ads claim more orders or units than Business Reports show for that product and period, cap ad-attributed sales at the actual number. Over-claiming is common, from different attribution windows or halo orders.
 - **Halo orders:** click an ad for A, buy B from the same brand. Decide with the user at Stop 1 whether halo orders count toward the advertised product. Use the same rule in every period you compare.
-- Zero on-site spend and zero clicks this period: "on-site ads, direct" is 0, measured, high confidence. Mark the cannibalization and overlap checks "not applicable (no on-site ads this period)". This is a stated decision. Nothing was skipped.
+- Zero on-Amazon spend and zero clicks this period: "on-Amazon ads, direct" is 0, measured, high confidence. Mark the cannibalization and overlap checks "not applicable (no on-Amazon ads this period)". This is a stated decision. Nothing was skipped.
 - Ads ran but the report is missing: that's a data gap. Give a range. Never write 0.
 
 ---
@@ -49,7 +49,7 @@
 **Rules:**
 - How much is truly extra usually can't be measured with the user's data. Treat it as an estimate gap: give a most likely value and a range.
 - The range must include low values, i.e. the possibility that most orders would have happened anyway.
-- With no on-site search term report and no period when on-site ads were switched off and on, the data can't show whether on-site ads added any orders at all. Then the range must reach "almost all would have bought anyway" (on-site direct close to 0). Narrow the top of the range only with evidence that competitors bid on your brand term. In that case the most likely value is the middle of the range, labeled "assumption: this data can't tell".
+- With no on-Amazon search term report and no period when on-Amazon ads were switched off and on, the data can't show whether on-Amazon ads added any orders at all. Then the range must reach "almost all would have bought anyway" (on-Amazon direct close to 0). Narrow the top of the range only with evidence that competitors bid on your brand term. In that case the most likely value is the middle of the range, labeled "assumption: this data can't tell".
 - New-to-brand (NTB) share can't answer this. It measures whether the customer is new. It can't tell whether they'd have bought without the ad. Don't use it to size cannibalization.
 - If competitors bid on your brand term, brand ads have real defense value. Never count them all as cannibalization. The "branded clicks are all cannibalization" claim has been disproved (see U13 in `08-external-evidence.md`).
 - The period used to calculate the baseline, and each of the three comparison periods (main baseline, alternate A, alternate B; core rules section 9), must use exactly the same cannibalization rule as the analysis period. Otherwise unallocated inflates.
@@ -61,30 +61,30 @@
 
 ---
 
-## 4. How on-site ads relate to off-site ads: overlap and harvest
+## 4. How on-Amazon ads relate to off-site ads: overlap and harvest
 
-**One sentence:** the same order may be counted both in on-site ad reports and in the off-site DEMO estimate (overlap), and demand created off-site may be converted by your on-site brand ads (harvest). Both are written as observations only. No money moves.
+**One sentence:** the same order may be counted both in on-Amazon ad reports and in the off-site DEMO estimate (overlap), and demand created off-site may be converted by your on-Amazon brand ads (harvest). Both are written as observations only. No money moves.
 
 Only needed when off-site ads also ran.
 
 ### 4.1 Overlap
 
-**Example:** a shopper clicks a Google ad, then clicks your Sponsored Products ad, then buys. That order may be counted both in the off-site DEMO estimate and in "on-site direct".
+**Example:** a shopper clicks a Google ad, then clicks your Sponsored Products ad, then buys. That order may be counted both in the off-site DEMO estimate and in "on-Amazon direct".
 
 **Rules:**
-- Off-site is shown separately with the DEMO and never added into the four revenue parts (module 4), so nothing is subtracted from on-site direct for overlap.
-- The report says in one sentence: off-site and on-site numbers may count the same order, so they can't be added together.
+- Off-site is shown separately with the DEMO and never added into the four revenue parts (module 4), so nothing is subtracted from on-Amazon direct for overlap.
+- The report says in one sentence: off-site and on-Amazon numbers may count the same order, so they can't be added together.
 
 ### 4.2 Harvest
 
-**One sentence:** a shopper clicks an off-site ad, doesn't buy, later searches your brand on Amazon and buys through your brand ad. The demand came from off-site; the credit went to on-site.
+**One sentence:** a shopper clicks an off-site ad, doesn't buy, later searches your brand on Amazon and buys through your brand ad. The demand came from off-site; the credit went to on-Amazon ads.
 
 **Example:** one week Google spend doubled, and brand-ad orders that week were 50 above normal. Other weeks show no such pattern. Some of those 50 may be harvest.
 
 **Rules:**
 - Calling something harvest needs an off-site signal: an off-site tracker recorded a touch, or off-site spend bursts line up in time with brand-ad order bursts.
-- No off-site signal: brand-ad orders count only as cannibalization or real on-site value, never as harvest.
-- Harvest goes in a side section only, written as an observation: the most likely direction, how sure, and what would confirm it (core rules section 8). Nothing is subtracted from on-site direct, and nothing is added to off-site.
+- No off-site signal: brand-ad orders count only as cannibalization or real on-Amazon value, never as harvest.
+- Harvest goes in a side section only, written as an observation: the most likely direction, how sure, and what would confirm it (core rules section 8). Nothing is subtracted from on-Amazon direct, and nothing is added to off-site.
 - Industry percentages for harvest or incrementality never go into any number. Direction only.
 
 **Details for Claude:** look at timing: in weeks when off-site spend clearly jumped, how many brand-ad orders came in above normal. Avoid big promotions (e.g. Prime Day, Black Friday), since they lift brand searches on their own.
@@ -136,7 +136,7 @@ Only needed when off-site ads also ran.
 
 ## 7. What to hand over
 
-1. **On-site ads, direct:** amount, share of total revenue, cannibalization deducted (most likely value and range), labels, script numbers.
+1. **On-Amazon ads, direct:** amount, share of total revenue, cannibalization deducted (most likely value and range), labels, script numbers.
 2. **Overlap and harvest side section** (if off-site ads ran): observations only, no money moved.
 3. **The 12-item list, one row each:** conclusion, good or bad, evidence, how sure, what would confirm it.
 4. **Recommendations broken down until someone can act:** which campaign, which search term, which product, what to change, which number to watch, when to check again.

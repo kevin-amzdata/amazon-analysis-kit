@@ -1,8 +1,8 @@
 # Amazon Analysis Kit for Claude
 
-> **December 2026 update:** the off-site module now uses the "[Offsite Restore Model DEMO](https://github.com/kevin-amzdata/offsite-restore-model-demo)"; the revenue split now has four parts and no longer allocates indirect effects.
+> **December 2026 update:** the off-site module now uses the "[Off-Amazon Attribution Recovery Model DEMO](https://github.com/kevin-amzdata/offsite-restore-model-demo)"; the revenue split now has four parts and no longer allocates indirect effects.
 
-A set of rules that turns a Claude Project into a careful Amazon data analyst. You upload your own reports; Claude works out why revenue changed, what your on-site ads really brought, and what to do next.
+A set of rules that turns a Claude Project into a careful Amazon data analyst. You upload your own reports; Claude works out why revenue changed, what your on-Amazon ads really brought, and what to do next.
 
 [繁體中文說明](README.zh-TW.md)
 
@@ -11,17 +11,17 @@ A set of rules that turns a Claude Project into a careful Amazon data analyst. Y
 ## What it helps you do
 
 - **Why revenue changed:** each product split into traffic, conversion, order value and Buy Box, to find which product and which factor moved.
-- **Where each dollar came from:** total revenue split into four parts: baseline, on-site ads direct, external events direct, unallocated.
-- **What on-site ads really brought:** people who would have bought anyway taken out, then a 12-item check of the good and the bad, down to which campaign or search term to change.
+- **Where each dollar came from:** total revenue split into four parts: baseline, on-Amazon ads direct, external events direct, unallocated.
+- **What on-Amazon ads really brought:** people who would have bought anyway taken out, then a 12-item check of the good and the bad, down to which campaign or search term to change.
 - **Buy Box, stock, new products:** these structural problems are checked first, so supply problems aren't blamed on ads.
 - **The next 13 weeks:** a baseline, a few possible paths, and a decision tree.
-- **Off-site ads:** counted separately with the "Offsite Restore Model DEMO" and shown on their own next to the four parts (see below).
+- **Off-site ads:** counted separately with the "Off-Amazon Attribution Recovery Model DEMO" and shown on their own next to the four parts (see below).
 
 ---
 
 ## For practitioners: what's different
 
-- **Revenue is split into four parts that must add up to the cent.** Baseline, on-site ads direct, external events direct, unallocated. There is no reliable way yet to split organic orders set off by ads across the ads, so all of it stays in unallocated, and the kit says so.
+- **Revenue is split into four parts that must add up to the cent.** Baseline, on-Amazon ads direct, external events direct, unallocated. There is no reliable way yet to split organic orders set off by ads across the ads, so all of it stays in unallocated, and the kit says so.
 - **No channel weights.** The "Google traffic counts 3× for ranking" type of claim has no traceable source, and the kit explains why.
 - **Every number comes from code, with a most likely value, a 90% range and a label** (measured, derived, external, assumption, user decision). "Can't be calculated" is not an allowed answer.
 - **A list of popular claims with no reliable source,** checked against papers, patents and official docs, so Claude never uses them to fill gaps.
@@ -31,14 +31,14 @@ The files are written in plain language on purpose. The technical detail Claude 
 
 ---
 
-## Off-site ads: the "Offsite Restore Model DEMO"
+## Off-site ads: the "Off-Amazon Attribution Recovery Model DEMO"
 
-**What it counts:** units bought on Amazon within 14 days after someone clicked an off-site ad (including other products from the same brand). It counts the same way Amazon's own ads reports do. It includes people who would have bought anyway, so it is shown on its own next to the four revenue parts, never added into them.
+**What it counts:** units bought on Amazon within 14 days after someone clicked an off-site ad (including other products from the same brand). It calculates metrics the way Amazon's ad reports do, but with one 14-day attribution window. It includes people who would have bought anyway, so it is shown on its own next to the four revenue parts, never added into them.
 
 **Why it:**
 - Tested at scale on simulated shops, with the scores published.
 - Works for any brand.
-- Counts the same way as Amazon's own ads reports.
+- Calculates metrics the way Amazon's ad reports do, but with one 14-day attribution window.
 
 **Accuracy:** "right" means the estimate lands within 25% above or below the true answer; if the true answer is 100 units, 75 to 125 counts as right. On the same simulated test (1,500 simulated shops, 3,480 questions, each with a known answer), taking Amazon's own number as is gets 2 in 10 right and the DEMO gets 4. One question is one market of one shop. The DEMO is a very early, simplified version; the full model is not public and gets 7 to 8 in 10 right on the same test. So far everything has been tested only on simulated data, with no check against a real ad account yet.
 
@@ -79,7 +79,7 @@ Not sure which reports to pull? See `09-report-checklist.md`.
 |---|---|
 | `00-project-instructions.md` | Setup steps and the block to paste into the Project |
 | `01-core-rules.md` | Rules for every analysis |
-| `02` to `06` | Modules: revenue change and the four-part split, on-site ads, Buy Box / stock / new products, off-site ads (with the DEMO), next 13 weeks |
+| `02` to `06` | Modules: revenue change and the four-part split, on-Amazon ads, Buy Box / stock / new products, off-site ads (with the DEMO), next 13 weeks |
 | `07-deep-dive-and-report.md` | Stop 4 and the final report |
 | `08-external-evidence.md` | Outside numbers already checked, and claims with no reliable source |
 | `09-report-checklist.md` | Which reports to pull, plus a safe way to let Claude set them up in your browser |

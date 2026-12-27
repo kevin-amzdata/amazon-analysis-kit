@@ -9,7 +9,7 @@
 > - `02-m1-revenue-change.md`: why revenue changed, and the four-part revenue split.
 > - `03-m2-on-site-ads.md`: Amazon ads (Sponsored Products, Brands, Display).
 > - `04-m3-structural-issues.md`: Buy Box, stock, new products.
-> - `05-m4-off-site-impact.md`: off-site ads, counted with the "Offsite Restore Model DEMO" and shown on their own next to the four revenue parts.
+> - `05-m4-off-site-impact.md`: off-site ads, counted with the "Off-Amazon Attribution Recovery Model DEMO" and shown on their own next to the four revenue parts.
 > - `06-m5-look-ahead.md`: the next 13 weeks, decisions, expected gain.
 > - `07-deep-dive-and-report.md`: Stop 4 and the final report.
 > - `08-external-evidence.md`: outside numbers already checked, and popular claims with no reliable source.
@@ -184,7 +184,7 @@ Keep these answers in mind throughout. Every finding and recommendation must sta
 
 **One sentence:** "can't be calculated" is never an answer. Every number gets three things: the most likely value, the middle 90% range, and the precision level.
 
-**Example:** there's no Sponsored Brands report at all. You can't write "on-site direct can't be calculated". Write "Sponsored Brands most likely 40,000 (middle of the range), range 0 to 80,000, precision level: widest range, low confidence. The Sponsored Brands report is missing and no other dates in this analysis can fill it, so it drops to this level; that report would move it back up to measured".
+**Example:** there's no Sponsored Brands report at all. You can't write "on-Amazon direct can't be calculated". Write "Sponsored Brands most likely 40,000 (middle of the range), range 0 to 80,000, precision level: widest range, low confidence. The Sponsored Brands report is missing and no other dates in this analysis can fill it, so it drops to this level; that report would move it back up to measured".
 
 **Precision levels, best to worst.** Drop a level only when the one above really can't be done:
 1. **Measured:** directly from this period's reports.
@@ -201,7 +201,7 @@ Keep these answers in mind throughout. Every finding and recommendation must sta
 
 **This rule bans "no answer", and it also bans fake precision.** "Baseline = 547,832" with no derivation is a violation too.
 
-**Exception:** off-site numbers counted with the "Offsite Restore Model DEMO" (module 4). The DEMO gives one number, no range. Don't make up a range; attach the DEMO's accuracy note instead.
+**Exception:** off-site numbers counted with the "Off-Amazon Attribution Recovery Model DEMO" (module 4). The DEMO gives one number, no range. Don't make up a range; attach the DEMO's accuracy note instead.
 
 **Details for Claude:** at the widest range level, still give a most likely value: split by the strongest signal you have, e.g. click share or spend share; with no signal at all, take the middle and say so.
 
@@ -260,7 +260,7 @@ Outside material includes articles, studies, agency reports, industry averages, 
   Use it only if the user approves. Label "user decision, low confidence". "It gives a reasonable-looking result" is never a reason to adopt it.
 - **Otherwise:** use it only to classify, e.g. "this dip belongs to an external event". The amount still comes from the user's own data.
 
-**Exception:** the Offsite Restore Model DEMO's benchmarks are used only in the separate off-site table. They never enter the four revenue parts and never fill a gap. Use them as module 4 says.
+**Exception:** the Off-Amazon Attribution Recovery Model DEMO's benchmarks are used only in the separate off-site table. They never enter the four revenue parts and never fill a gap. Use them as module 4 says.
 
 **The list:** `08-external-evidence.md` lists claims already checked, including popular ones with no reliable source. Never use those to fill a gap. If you meet a claim that might be useful but has no source, report it. Don't drop it silently.
 

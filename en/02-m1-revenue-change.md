@@ -189,34 +189,34 @@ Mixed together, all three are invisible.
 
 ## 12. The four-part revenue split
 
-**One sentence:** split total revenue into four parts: baseline, on-site ads direct, external events direct, unallocated. The four parts must add up to total revenue exactly, to the cent.
+**One sentence:** split total revenue into four parts: baseline, on-Amazon ads direct, external events direct, unallocated. The four parts must add up to total revenue exactly, to the cent.
 
 **The four parts:**
 
 | Part | Plain meaning |
 |---|---|
 | Baseline | What you'd sell anyway, without this push |
-| On-site ads, direct | Bought after clicking an Amazon ad, minus people who would have bought anyway (module 2) |
+| On-Amazon ads, direct | Bought after clicking an Amazon ad, minus people who would have bought anyway (module 2) |
 | External events, direct | Caused by something other than ads: big sales, a viral post, a stockout (a stockout is negative) |
 | Unallocated | What's left after the three parts above. There is no reliable way yet to split it across ads |
 
 **Order:**
 1. Baseline (section 13).
-2. On-site ads, direct (module 2).
+2. On-Amazon ads, direct (module 2).
 3. External events, direct (section 14).
-4. Unallocated = total revenue − baseline − on-site direct − external direct (section 15).
+4. Unallocated = total revenue − baseline − on-Amazon direct − external direct (section 15).
 5. Sum check and ranges (section 17).
 
 Every part gets a "most likely value" and a "range". Before calculating, rank the methods for every number you'll estimate and write them into the plan. The main number uses the first one (core rules 5.7).
 
-**Off-site is not one of the four parts.** Off-site is counted separately with the "Offsite Restore Model DEMO" and shown on its own next to the four parts (module 4).
+**Off-site is not one of the four parts.** Off-site is counted separately with the "Off-Amazon Attribution Recovery Model DEMO" and shown on its own next to the four parts (module 4).
 
 **Full example (made-up numbers):** one product, one market, 30 days. Total revenue 1,000,000.
 
 | Step | What | Result |
 |---|---|---|
 | 1 | Baseline: off-site was paused for three weeks last month. Week 1 still had leftover effect from earlier ads, so skip it; use the daily non-ad sales from the last two weeks | 550,000 |
-| 2 | On-site direct: ad reports say 260,000, minus 60,000 from people who would have bought anyway | 200,000 |
+| 2 | On-Amazon direct: ad reports say 260,000, minus 60,000 from people who would have bought anyway | 200,000 |
 | 3 | External direct: one week had a big event; compared with a market that got no extra off-site spend | 60,000 |
 | 4 | Unallocated: 1,000,000 − 550,000 − 200,000 − 60,000 | 190,000 |
 
@@ -226,7 +226,7 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 
 **What data you need:**
 - The Business Reports from section 2, plus the 4 weeks before the analysis period.
-- On-site ad reports (module 2).
+- On-Amazon ad reports (module 2).
 - Whole-store sales for the same dates (to remove seasonality and as a comparison).
 - Nice to have: a period of 3+ weeks with off-site fully paused, and last year's same period.
 
@@ -290,12 +290,12 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 
 ## 15. Unallocated: no reliable way yet to split it across ads
 
-**One sentence:** total revenue minus baseline, on-site direct and external direct is unallocated. Say it plainly: there is no reliable way yet to split it across ads.
+**One sentence:** total revenue minus baseline, on-Amazon direct and external direct is unallocated. Say it plainly: there is no reliable way yet to split it across ads.
 
 **Example:** in the section 12 example, unallocated is 190,000. The report says: "190,000 can't be traced to a source yet. It may include organic orders set off by ads, and it may include error in the baseline estimate."
 
 **What may be inside (for explanation only, no separate amounts):**
-- Organic orders set off by ads, on-site or off-site.
+- Organic orders set off by ads, on-Amazon or off-site.
 - Orders from people who clicked an off-site ad (off-site is not one of the four parts, so they land here).
 - People who saw an off-site ad and later came back on their own.
 - Error in the baseline and other estimates.
@@ -339,10 +339,10 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 **Ranges:** every part gets a middle 90% range (under the current assumptions, about a 90% chance the true number falls inside). Ranges come from a computer simulation: vary the uncertain numbers at random, recalculate thousands to tens of thousands of times, and see where results land.
 
 **Details for Claude (simulation):**
-- Fixed: measured numbers (total revenue, on-site campaign totals).
+- Fixed: measured numbers (total revenue, on-Amazon campaign totals).
 - Varied: baseline error, cannibalization share, external direct estimates, and every other estimate.
 - Each distribution is centered on the main table's most likely value. With the user's own data, use its spread. Without it, high/medium/low confidence use ±10% / ±25% / ±40%, labeled "default, no basis", and report whether conclusions change when ranges widen or narrow.
-- Every run is a full scenario: draw inputs → baseline, on-site direct, external direct → unallocated → four parts summing to total revenue. Any run that breaks the sum means the code is wrong.
+- Every run is a full scenario: draw inputs → baseline, on-Amazon direct, external direct → unallocated → four parts summing to total revenue. Any run that breaks the sum means the code is wrong.
 - Drop physically impossible draws (e.g. a ratio above 1) and report how many.
 - Fix the random seed (so every rerun gives the same result). Check every 2,000 runs; stop when simulation error is under 1% of the range width; max 50,000 runs.
 - Report the middle 90% range for every number, and which uncertain input widens the unallocated range most. That input is the first item on the data request list.

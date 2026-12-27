@@ -11,7 +11,7 @@
 
 **One sentence:** before digging, confirm with the user what to dig into, who will read it, and which decisions it supports.
 
-**Example:** "This time: US and Japan, all products, September to October, on-site plus Google. The reader is the e-commerce lead, who already sees revenue and ACOS by market every week, so I won't repeat those. The decision is how to split next quarter's budget. The lead decides in early December, and the total can't exceed this year's."
+**Example:** "This time: US and Japan, all products, September to October, on-Amazon ads plus Google. The reader is the e-commerce lead, who already sees revenue and ACOS by market every week, so I won't repeat those. The decision is how to split next quarter's budget. The lead decides in early December, and the total can't exceed this year's."
 
 **In your own words, list three things for the user:**
 1. **Scope:** which markets, products, periods, channels to dig into.
@@ -28,7 +28,7 @@
 
 **One sentence:** write down the questions and judging rules before looking at numbers, so the rules can't shift after seeing results.
 
-**Example:** "Question: are Japan's automatic campaigns losing money? Break down to each campaign. Use the on-site ad report. Rule: with margin data, it counts as losing only if ACOS is above the product's margin and clicks are at least 100; without margin data, report the break-even margin only and don't call it a loss. Compare with the median of other markets."
+**Example:** "Question: are Japan's automatic campaigns losing money? Break down to each campaign. Use the on-Amazon ad report. Rule: with margin data, it counts as losing only if ACOS is above the product's margin and clicks are at least 100; without margin data, report the break-even margin only and don't call it a loss. Compare with the median of other markets."
 
 **Register for each area:**
 - The question, how deep to break it down, which report.
@@ -46,10 +46,10 @@
 
 **One sentence:** write something for all seven areas. If one doesn't apply, write one line saying why.
 
-1. **On-site ads:** campaigns, search terms, targeting, brand defense (module 2).
+1. **On-Amazon ads:** campaigns, search terms, targeting, brand defense (module 2).
 2. **Off-site ads:** the DEMO result per market, each campaign's landing, unseen flows (module 4). Unseen flows are sales your data can't see, such as orders won by another seller on your listing.
-3. **What ads really brought:** side effects and spillovers between on-site and off-site, good and bad. The focus is what ads actually brought. This area doesn't judge whether ROAS is high or low.
-   - For example: did off-site lift organic sales? Did on-site ads take clicks from your own organic listing?
+3. **What ads really brought:** side effects and spillovers between on-Amazon and off-site, good and bad. The focus is what ads actually brought. This area doesn't judge whether ROAS is high or low.
+   - For example: did off-site lift organic sales? Did on-Amazon ads take clicks from your own organic listing?
    - Go through module 2's checklist item by item.
    - Organic orders set off by ads stay in unallocated. Don't split them across ads yourself (module 1 section 15).
 4. **Business:** revenue, margin, stock and stockouts, price, Buy Box, other sellers on your listings.
@@ -144,7 +144,7 @@
 - Stock
 - Price and promotions
 - Buy Box and other sellers
-- On-site ads
+- On-Amazon ads
 - Off-site ads
 - What ads really brought
 - Markets and outside events
@@ -173,7 +173,7 @@
   - Markets
   - Which revenue is counted: only your own sales; other sellers on your listing and out-of-scope markets aren't
   - Currency and tax
-  - Which on-site ad types, which off-site campaigns
+  - Which on-Amazon ad types, which off-site campaigns
   - Which weeks define "normal"
   - Margin definition
   - Where the chances come from
@@ -202,7 +202,7 @@
 
 **One sentence:** think ahead about what readers will ask.
 
-**Example:** "Q: Where does the 1.9 off-site ROAS come from? A: it comes from the Offsite Restore Model DEMO: sales from units bought on Amazon within 14 days of a Google ad click, divided by spend. How we know: Google clicks that reached Amazon × the search ad benchmark × average price per unit. Ruled out: nothing; the DEMO gives only a rough estimate. Not ruled out yet: people who would have bought anyway, so it can't be added to the four revenue parts; accuracy is 4 in 10 right on a simulated test, tested on simulated data only."
+**Example:** "Q: Where does the 1.9 off-site ROAS come from? A: it comes from the Off-Amazon Attribution Recovery Model DEMO: sales from units bought on Amazon within 14 days of a Google ad click, divided by spend. How we know: Google clicks that reached Amazon × the search ad benchmark × average price per unit. Ruled out: nothing; the DEMO gives only a rough estimate. Not ruled out yet: people who would have bought anyway, so it can't be added to the four revenue parts; accuracy is 4 in 10 right on a simulated test, tested on simulated data only."
 
 **Each question has five parts:** the likely question, a one-sentence answer, how we know, what was ruled out, what wasn't (with the most likely direction).
 
