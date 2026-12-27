@@ -84,10 +84,10 @@
 
 **One sentence:** the user's options × the scenarios → outcome ranges, drawn as a tree.
 
-**Example:** options are "keep off-site budget" and "cut it in half"; scenarios are A and B. Each of the four cells gets a range. With margin data, the reader sees at a glance: under A, cutting is better; under B, keeping is better. Without margin data, write only a condition, e.g. "keeping only beats cutting if your margin is above X%".
+**Example:** options are "keep off-Amazon budget" and "cut it in half"; scenarios are A and B. Each of the four cells gets a range. With margin data, the reader sees at a glance: under A, cutting is better; under B, keeping is better. Without margin data, write only a condition, e.g. "keeping only beats cutting if your margin is above X%".
 
 **Rules:**
-- Example options: how much stock, keep or cut off-site budget, which product to push.
+- Example options: how much stock, keep or cut off-Amazon budget, which product to push.
 - At most 3 options × 3 scenarios. List the rest beside it.
 - Options are business decisions. Propose candidates from the findings; the user confirms or edits at Stop 3. In "run to the end" mode, use yours, labeled "assumption".
 - **Without margin data:** don't recommend between options. Write a condition: "B only beats A if your margin is above X%" (break-even margin). If the user says "just pick one", tell them there's no recommendation without margin data, and ask them to choose.

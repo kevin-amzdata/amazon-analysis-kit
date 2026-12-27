@@ -2,7 +2,7 @@
 
 > **寫給 Claude 照著做，也要讓人看得懂。** 照 `01-core-rules.md` 做，名詞照 `glossary.md`。
 > **什麼時候用：** 使用者想知道站外廣告（臉書、Google、YouTube、TikTok 這類）帶到 Amazon 的成果。
-> **做法：** 站外用公開的「[站外還原模型 DEMO 版](https://github.com/kevin-amzdata/offsite-restore-model-demo)」算。結果放在營收四塊（模組一第 12 節）旁邊單獨列，不加進四塊。
+> **做法：** 站外用公開的「[站外還原模型 DEMO 版](https://github.com/kevin-amzdata/off-amazon-attribution-recovery-model-demo)」算。結果放在營收四塊（模組一第 12 節）旁邊單獨列，不加進四塊。
 > **怎麼讀：** 每一節先用一句話講重點，大部分附一個例子，再列規則。標題寫「給 Claude 的細節」的格子，人可以跳過，Claude 一定要照做。
 
 ---
@@ -46,7 +46,7 @@
 **一句話：** 這個程式庫裡沒有 DEMO 的檔案。到 DEMO 的程式庫下載，跟你的站外資料一起放進同一個 Project，再請 Claude 照 DEMO 的 README 跑。
 
 **步驟：**
-1. 打開 [DEMO 的程式庫](https://github.com/kevin-amzdata/offsite-restore-model-demo)，按綠色的「Code」→「Download ZIP」，解壓縮。
+1. 打開 [DEMO 的程式庫](https://github.com/kevin-amzdata/off-amazon-attribution-recovery-model-demo)，按綠色的「Code」→「Download ZIP」，解壓縮。
 2. 把 `demo.py`、`rates_demo.csv` 和 DEMO 的 README（中文 `README.md`、英文 `README.en.md`），上傳到放這套規則的同一個 Project。
 3. 準備兩張表：`campaigns.csv`（每個廣告活動一列）和 `daily.csv`（每天每個廣告活動一列）。欄位照 DEMO 的 README。也可以上傳站外廣告報表（`09-report-checklist.md` 的 C1；先到官網的活動再加 C2），請 Claude 照 DEMO 的 README 整理成這兩張表。
 4. 有每件平均售價的話，再加一張 `prices.csv`，DEMO 才會算銷售額、ROAS、ACOS。

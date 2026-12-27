@@ -61,33 +61,33 @@
 
 ---
 
-## 4. How on-Amazon ads relate to off-site ads: overlap and harvest
+## 4. How on-Amazon ads relate to off-Amazon ads: overlap and harvest
 
-**One sentence:** the same order may be counted both in on-Amazon ad reports and in the off-site DEMO estimate (overlap), and demand created off-site may be converted by your on-Amazon brand ads (harvest). Both are written as observations only. No money moves.
+**One sentence:** the same order may be counted both in on-Amazon ad reports and in the off-Amazon DEMO estimate (overlap), and demand created off Amazon may be converted by your on-Amazon brand ads (harvest). Both are written as observations only. No money moves.
 
-Only needed when off-site ads also ran.
+Only needed when off-Amazon ads also ran.
 
 ### 4.1 Overlap
 
-**Example:** a shopper clicks a Google ad, then clicks your Sponsored Products ad, then buys. That order may be counted both in the off-site DEMO estimate and in "on-Amazon direct".
+**Example:** a shopper clicks a Google ad, then clicks your Sponsored Products ad, then buys. That order may be counted both in the off-Amazon DEMO estimate and in "on-Amazon direct".
 
 **Rules:**
-- Off-site is shown separately with the DEMO and never added into the four revenue parts (module 4), so nothing is subtracted from on-Amazon direct for overlap.
-- The report says in one sentence: off-site and on-Amazon numbers may count the same order, so they can't be added together.
+- Off-Amazon ads are shown separately with the DEMO and never added into the four revenue parts (module 4), so nothing is subtracted from on-Amazon direct for overlap.
+- The report says in one sentence: off-Amazon and on-Amazon numbers may count the same order, so they can't be added together.
 
 ### 4.2 Harvest
 
-**One sentence:** a shopper clicks an off-site ad, doesn't buy, later searches your brand on Amazon and buys through your brand ad. The demand came from off-site; the credit went to on-Amazon ads.
+**One sentence:** a shopper clicks an off-Amazon ad, doesn't buy, later searches your brand on Amazon and buys through your brand ad. The demand came from off-Amazon ads; the credit went to on-Amazon ads.
 
 **Example:** one week Google spend doubled, and brand-ad orders that week were 50 above normal. Other weeks show no such pattern. Some of those 50 may be harvest.
 
 **Rules:**
-- Calling something harvest needs an off-site signal: an off-site tracker recorded a touch, or off-site spend bursts line up in time with brand-ad order bursts.
-- No off-site signal: brand-ad orders count only as cannibalization or real on-Amazon value, never as harvest.
-- Harvest goes in a side section only, written as an observation: the most likely direction, how sure, and what would confirm it (core rules section 8). Nothing is subtracted from on-Amazon direct, and nothing is added to off-site.
+- Calling something harvest needs an off-Amazon signal: an off-Amazon tracker recorded a touch, or off-Amazon spend bursts line up in time with brand-ad order bursts.
+- No off-Amazon signal: brand-ad orders count only as cannibalization or real on-Amazon value, never as harvest.
+- Harvest goes in a side section only, written as an observation: the most likely direction, how sure, and what would confirm it (core rules section 8). Nothing is subtracted from on-Amazon direct, and nothing is added to off-Amazon ads.
 - Industry percentages for harvest or incrementality never go into any number. Direction only.
 
-**Details for Claude:** look at timing: in weeks when off-site spend clearly jumped, how many brand-ad orders came in above normal. Avoid big promotions (e.g. Prime Day, Black Friday), since they lift brand searches on their own.
+**Details for Claude:** look at timing: in weeks when off-Amazon spend clearly jumped, how many brand-ad orders came in above normal. Avoid big promotions (e.g. Prime Day, Black Friday), since they lift brand searches on their own.
 
 ---
 
@@ -113,7 +113,7 @@ Only needed when off-site ads also ran.
 | 8 | Does an extra dollar still pay? | Compare neighboring weeks where spend changed (marginal ROAS). If there are no such weeks, say so. If budgets were only raised when things went well, the result is biased upward; say that too. | Average return can look fine while the last dollars lose money. |
 | 9 | Is spend running when you don't hold the Buy Box? | Daily Buy Box share × daily spend by ad type. Sponsored Brands and Sponsored Display can run without the Buy Box and send people to a page another seller converts. | An unseen flow (unseen is not 0; core rules 5.4): flag it, don't call it waste. |
 | 10 | During a launch, are ads building something? | Weekly units, rank, review count, and new-to-brand share for brand and display ads. If the period is too short, describe only, no conclusion. | High ACoS during launch can be normal. Judge it against the launch purpose. |
-| 11 | Did off-site ads change your brand-defense ads? | All three together: off-site high-intent clicks jump; brand-defense conversion falls; brand-defense clicks flat or slightly up. Only needed when off-site search ads ran. | All three hold: off-site reached the high-intent shoppers first. The buying path changed; no business was lost. |
+| 11 | Did off-Amazon ads change your brand-defense ads? | All three together: off-Amazon high-intent clicks jump; brand-defense conversion falls; brand-defense clicks flat or slightly up. Only needed when off-Amazon search ads ran. | All three hold: off-Amazon ads reached the high-intent shoppers first. The buying path changed; no business was lost. |
 | 12 | Does each campaign's result match its purpose? | Campaign names, the user's notes. | Brand defense, launch, clearance and competitor attack are each judged differently. |
 
 ---
@@ -137,6 +137,6 @@ Only needed when off-site ads also ran.
 ## 7. What to hand over
 
 1. **On-Amazon ads, direct:** amount, share of total revenue, cannibalization deducted (most likely value and range), labels, script numbers.
-2. **Overlap and harvest side section** (if off-site ads ran): observations only, no money moved.
+2. **Overlap and harvest side section** (if off-Amazon ads ran): observations only, no money moved.
 3. **The 12-item list, one row each:** conclusion, good or bad, evidence, how sure, what would confirm it.
 4. **Recommendations broken down until someone can act:** which campaign, which search term, which product, what to change, which number to watch, when to check again.

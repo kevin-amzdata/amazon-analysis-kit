@@ -111,14 +111,14 @@ Mixed together, all three are invisible.
 
 ---
 
-## 7. Step 5: Check where off-site ads send people (required when off-site ads exist)
+## 7. Step 5: Check where off-Amazon ads send people (required when off-Amazon ads exist)
 
-**One sentence:** where each off-site campaign really lands decides how it goes into the DEMO, and which sales you can't see.
+**One sentence:** where each off-Amazon campaign really lands decides how it goes into the DEMO, and which sales you can't see.
 
 **Example:** a Google ad leads to a distributor's listing on Amazon. What sells there never shows up in your reports.
 
 **Rules:**
-- Check where each off-site campaign really lands: straight on Amazon, on your own site first, or somewhere you can't see sales (another seller, a distributor's listing). Fill in the first two for the DEMO as module 4 section 3 says.
+- Check where each off-Amazon campaign really lands: straight on Amazon, on your own site first, or somewhere you can't see sales (another seller, a distributor's listing). Fill in the first two for the DEMO as module 4 section 3 says.
 - Clicks that end on another seller's offer or a page you can't see are an "unseen flow" (core rules 5.4: unseen is not 0). Never treat them as 0. Never use them to say the channel is inefficient.
 
 ---
@@ -209,26 +209,26 @@ Mixed together, all three are invisible.
 
 Every part gets a "most likely value" and a "range". Before calculating, rank the methods for every number you'll estimate and write them into the plan. The main number uses the first one (core rules 5.7).
 
-**Off-site is not one of the four parts.** Off-site is counted separately with the "Off-Amazon Attribution Recovery Model DEMO" and shown on its own next to the four parts (module 4).
+**Off-Amazon ads are not one of the four parts.** Off-Amazon ads are counted separately with the "Off-Amazon Attribution Recovery Model DEMO" and shown on their own next to the four parts (module 4).
 
 **Full example (made-up numbers):** one product, one market, 30 days. Total revenue 1,000,000.
 
 | Step | What | Result |
 |---|---|---|
-| 1 | Baseline: off-site was paused for three weeks last month. Week 1 still had leftover effect from earlier ads, so skip it; use the daily non-ad sales from the last two weeks | 550,000 |
+| 1 | Baseline: off-Amazon ads were paused for three weeks last month. Week 1 still had leftover effect from earlier ads, so skip it; use the daily non-ad sales from the last two weeks | 550,000 |
 | 2 | On-Amazon direct: ad reports say 260,000, minus 60,000 from people who would have bought anyway | 200,000 |
-| 3 | External direct: one week had a big event; compared with a market that got no extra off-site spend | 60,000 |
+| 3 | External direct: one week had a big event; compared with a market that got no extra off-Amazon spend | 60,000 |
 | 4 | Unallocated: 1,000,000 − 550,000 − 200,000 − 60,000 | 190,000 |
 
 Sum: 550,000 + 200,000 + 60,000 + 190,000 = 1,000,000.
 
-The report must say clearly: unallocated is not "what off-site brought", and not "money wasted". It is the part with no reliable way yet to split it (section 15).
+The report must say clearly: unallocated is not "what off-Amazon ads brought", and not "money wasted". It is the part with no reliable way yet to split it (section 15).
 
 **What data you need:**
 - The Business Reports from section 2, plus the 4 weeks before the analysis period.
 - On-Amazon ad reports (module 2).
 - Whole-store sales for the same dates (to remove seasonality and as a comparison).
-- Nice to have: a period of 3+ weeks with off-site fully paused, and last year's same period.
+- Nice to have: a period of 3+ weeks with off-Amazon ads fully paused, and last year's same period.
 
 ---
 
@@ -236,19 +236,19 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 
 **One sentence:** what you'd sell with your normal ads and the people who find you on their own. The long-run effect built up by steady past advertising is included here too.
 
-**Example:** off-site was paused for three weeks last month. In week 1, earlier ads were still wearing off, so it doesn't count. In the last two weeks, daily non-ad sales averaged about 18,333. Times 30 days is about 550,000, the baseline in the section 12 example.
+**Example:** off-Amazon ads were paused for three weeks last month. In week 1, earlier ads were still wearing off, so it doesn't count. In the last two weeks, daily non-ad sales averaged about 18,333. Times 30 days is about 550,000, the baseline in the section 12 example.
 
 **Rules:**
 - The period used to calculate the baseline (e.g. the pause), and each of the three comparison periods (main baseline, alternate A, alternate B; core rules section 9), must use the same method as the analysis period, including how "would have bought anyway" is subtracted.
 - Write which method you used, and why you didn't use a better one.
 
 **How to find it, best to worst:**
-1. **Find a period with zero off-site spend.** Baseline = daily non-ad sales in that period, scaled to this analysis period.
+1. **Find a period with zero off-Amazon spend.** Baseline = daily non-ad sales in that period, scaled to this analysis period.
    - Skip the first week after the pause (default 1 week). Earlier ads are still wearing off. In markets that were ever paused for 3+ full weeks, you may estimate it from the data, up to 4 weeks (see details below).
    - Too early: leftover effect is still mixed in, so baseline is too high and unallocated too low. Too late: the long-run effect is fading too, so baseline is too low and unallocated too high. Write both biases.
    - Always check three things: is the daily level steady; did it hit a promotion or event; how far is it from the midpoint of the analysis period. If a check fails, still calculate. Fix what you can (e.g. remove the trend). If you can't, widen the range and lower confidence.
 2. **Convert Best Seller Rank to sales.** Only with the right category, a reliable rank-to-sales relationship, and after calibrating with this product's own data in this market. Low confidence.
-3. **If neither works, use how spend went up and down.** Compare each week's off-site spend with its non-ad sales, and work back to "sales when off-site spend is 0". Low confidence.
+3. **If neither works, use how spend went up and down.** Compare each week's off-Amazon spend with its non-ad sales, and work back to "sales when off-Amazon spend is 0". Low confidence.
 
 **Baseline of 0:** only when you can prove there are no organic sales, e.g. a brand-new product with no non-ad sales yet. A mature product at 0 means every sale is credited to ads. Not allowed.
 
@@ -256,7 +256,7 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 
 **Details for Claude:**
 - Leftover buffer default: 1 week. If this market was ever paused for 3+ full weeks in a row, estimate it from the data: when non-ad sales stop falling and return to their normal range. Max 4 weeks. Use the earliest stable full weeks after the buffer.
-- Method 3 is the spend-variation method: weekly non-ad sales against this week's plus previous weeks' off-site spend; take the level at "spend = 0".
+- Method 3 is the spend-variation method: weekly non-ad sales against this week's plus previous weeks' off-Amazon spend; take the level at "spend = 0".
   - Weeks where spend was changed because of how business was going must be listed and excluded before looking at sales.
   - If spend relates as strongly to the previous week's sales as to the next week's, spend is chasing demand. Label low confidence.
   - Use only the "spend = 0" level. Never use the slope (extra sales per extra unit of spend).
@@ -279,7 +279,7 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 - Growth from a new product launch itself (module 3)
 - Demand pulled forward or pushed back around big sales
 
-**Example:** during a big event week you added off-site spend in the US but not in the UK. The UK also sold 20% more that week. So that 20% looks more like the event than off-site.
+**Example:** during a big event week you added off-Amazon spend in the US but not in the UK. The UK also sold 20% more that week. So that 20% looks more like the event than off-Amazon ads.
 
 **Rules:**
 - Outside research only decides whether something belongs here. The amount always comes from the user's own data, e.g. comparing with a market or product that had the same event but no extra spend.
@@ -295,16 +295,16 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 **Example:** in the section 12 example, unallocated is 190,000. The report says: "190,000 can't be traced to a source yet. It may include organic orders set off by ads, and it may include error in the baseline estimate."
 
 **What may be inside (for explanation only, no separate amounts):**
-- Organic orders set off by ads, on-Amazon or off-site.
-- Orders from people who clicked an off-site ad (off-site is not one of the four parts, so they land here).
-- People who saw an off-site ad and later came back on their own.
+- Organic orders set off by ads, on-Amazon or off-Amazon.
+- Orders from people who clicked an off-Amazon ad (off-Amazon ads are not one of the four parts, so they land here).
+- People who saw an off-Amazon ad and later came back on their own.
 - Error in the baseline and other estimates.
 - Outside causes not yet known.
 
 **Rules:**
 - Never split unallocated across any ad or channel. Not by orders, spend, clicks, or any ratio.
 - Never use the size of unallocated to prove that ads work or don't.
-- Never use the off-site DEMO number to explain, offset or split unallocated (module 4 section 5).
+- Never use the off-Amazon DEMO number to explain, offset or split unallocated (module 4 section 5).
 - Run items 1 and 2 in module 2 section 5 (do organic sales drop when ads are cut; is ad traffic eating organic traffic). Write the results into the unallocated note as observations. Don't move any amount because of them.
 - Add: how much unallocated changes if the baseline is 5% or 10% too high or too low.
 - Unallocated below zero: see section 16.
@@ -315,14 +315,14 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 
 ## 16. When unallocated is negative
 
-**One sentence:** first check for calculation errors, then whether off-site hurt sales. Only if neither, attach a label.
+**One sentence:** first check for calculation errors, then whether off-Amazon ads hurt sales. Only if neither, attach a label.
 
 **Check in order:**
 1. **Two common errors:**
    - baseline (the three checks in section 13, seasonality);
    - "would have bought anyway": same method in both periods?
    Fix and recalculate if wrong.
-2. **Did off-site actually hurt organic sales?** All three must hold: irrelevant search term clicks surged while conversion collapsed; rank fell afterward; stockouts, Buy Box and competitors are ruled out. Actually check and write the result. Never assume it.
+2. **Did off-Amazon ads actually hurt organic sales?** All three must hold: irrelevant search term clicks surged while conversion collapsed; rank fell afterward; stockouts, Buy Box and competitors are ruled out. Actually check and write the result. Never assume it.
 3. **If none of these, use three questions to choose a label.** They only choose a label. They never create or change a number.
    - Was demand used up early? A sales peak 1–4 weeks before the analysis period (big sale, discount), about the same size as this drop → label "demand pulled forward", goes to external direct. No data for the prior 4 weeks → write "can't tell", go to the next question. Don't guess.
    - Did the base level shift down? Rule out in order: competitors (they peaked, you hadn't before), stockouts, seasonality (needs last year's data). These go to external direct. If all are ruled out → stays in unallocated, labeled "unclassified".
@@ -334,7 +334,7 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 
 ## 17. Sum check and ranges
 
-**Sum check:** the four parts add up to total revenue exactly, to the cent. Also check that the off-site (DEMO) number is not in the sum.
+**Sum check:** the four parts add up to total revenue exactly, to the cent. Also check that the off-Amazon (DEMO) number is not in the sum.
 
 **Ranges:** every part gets a middle 90% range (under the current assumptions, about a 90% chance the true number falls inside). Ranges come from a computer simulation: vary the uncertain numbers at random, recalculate thousands to tens of thousands of times, and see where results land.
 
@@ -354,7 +354,7 @@ The report must say clearly: unallocated is not "what off-site brought", and not
 
 1. **The four parts:** amount, share of total revenue, most likely value and 90% range, labels, script number.
 2. **The unallocated note:** what may be inside, the change if baseline is 5% or 10% too high or too low, and the observations from module 2's evidence checks.
-3. **If off-site ads ran:** the off-site table on its own, next to the four parts (module 4 section 4).
+3. **If off-Amazon ads ran:** the off-Amazon table on its own, next to the four parts (module 4 section 4).
 4. **Data request list:** sorted by how much each item would narrow the unallocated range. Usually at the top:
    - a test switching ads on and off, staggered by product or market;
    - daily rank data.

@@ -14,7 +14,7 @@
 |---|---|---|
 | Why revenue changed, the four-part revenue split | A1, A2, B1 | A3, B3, C3 |
 | How on-Amazon ads are doing | A1, B1, B2 | B3, A4 |
-| What off-site ads brought to Amazon (counted with the DEMO) | C1; plus C2 for campaigns that go to your own site first | A2 (to work out the average price per unit) |
+| What off-Amazon ads brought to Amazon (counted with the DEMO) | C1; plus C2 for campaigns that go to your own site first | A2 (to work out the average price per unit) |
 | The next 13 weeks | Everything you used from the rows above | The same reports for the same weeks last year |
 
 **Example:** you want to know how many units your Google and Meta ads brought to Amazon. Pull C1. If the Meta ads go to your own site first, add C2. For ROAS, add A2.
@@ -23,8 +23,8 @@
 
 ## 2. Rules for every report
 
-- **Period:** the analysis period, plus the 8 weeks before it, plus the same weeks last year. Claude picks comparison periods from these (core rules section 9). If off-site was fully paused for 3+ weeks at some point, pull that too.
-- **Split by day where it's free:** A2, the ad reports and the off-site reports give a daily view in one file, so choose daily. A1 is the exception: one file per week by default (section 3).
+- **Period:** the analysis period, plus the 8 weeks before it, plus the same weeks last year. Claude picks comparison periods from these (core rules section 9). If off-Amazon ads were fully paused for 3+ weeks at some point, pull that too.
+- **Split by day where it's free:** A2, the ad reports and the off-Amazon reports give a daily view in one file, so choose daily. A1 is the exception: one file per week by default (section 3).
 - **One market and one currency per file.**
 - **Don't edit files:** upload the originals. No deleting columns, no totals, no manual currency changes.
 - **CSV or Excel both work.**
@@ -63,11 +63,11 @@ All of these are under Measurement & Reporting → Sponsored ads reports → Cre
 
 ---
 
-## 5. C. Off-site ads
+## 5. C. Off-Amazon ads
 
 | ID | Report | Where | Settings |
 |---|---|---|---|
-| C1 | Daily data for every off-site channel | Google Ads: Campaigns, segmented by Day. Meta: Ads Manager, breakdown by Day. Other channels (TikTok, X, affiliates, email) the same way. | One row per campaign per day: clicks, spend. Also note for each campaign which market it runs in, what kind of ad it is (search, social, video or display), and whether it links straight to Amazon or goes to your own site first. The DEMO needs these (module 4 section 3). |
+| C1 | Daily data for every off-Amazon channel | Google Ads: Campaigns, segmented by Day. Meta: Ads Manager, breakdown by Day. Other channels (TikTok, X, affiliates, email) the same way. | One row per campaign per day: clicks, spend. Also note for each campaign which market it runs in, what kind of ad it is (search, social, video or display), and whether it links straight to Amazon or goes to your own site first. The DEMO needs these (module 4 section 3). |
 | C2 | Bridge page analytics (only for campaigns that go to your own site first) | Google Analytics 4 or your analytics tool | Daily count of clicks on the "Go to Amazon" button, by campaign. |
 | C3 | Unpaid traffic log | Your own notes | Dates and links of influencer posts, press, viral posts. |
 

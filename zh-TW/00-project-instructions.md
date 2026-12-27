@@ -11,7 +11,7 @@
 2. **建 Project：** 左側選單「專案」→ 建立 → 取個名字 → 建立專案。
 3. **上傳規則檔：** 專案頁右側「背景資訊」→ 新增 → 上傳**一個**語言資料夾裡的 `01` 到 `09`，加上 `glossary.md`。兩種語言不要一起傳，Claude 會把每條規則讀兩次。這份 `00` 不用傳。
 4. **貼指令：** 專案頁右側「指示」→ 新增 → 把下一節那段文字貼進去 → 儲存指示。
-5. **有投站外廣告的話：** 到「[站外還原模型 DEMO 版](https://github.com/kevin-amzdata/offsite-restore-model-demo)」的程式庫下載，把 `demo.py`、`rates_demo.csv` 和它的 README 也傳進同一個 Project（做法見 `05` 第 3 節）。這套檔案裡沒有附 DEMO 的檔案。
+5. **有投站外廣告的話：** 到「[站外還原模型 DEMO 版](https://github.com/kevin-amzdata/off-amazon-attribution-recovery-model-demo)」的程式庫下載，把 `demo.py`、`rates_demo.csv` 和它的 README 也傳進同一個 Project（做法見 `05` 第 3 節）。這套檔案裡沒有附 DEMO 的檔案。
 6. **有空的話：** 把那段最後的「我的設定」填好。第 1 停 Claude 就會少問很多題。
 
 **先知道：** 一次完整分析很吃用量。試跑時，第 1 停跑了兩三分鐘；四個停點全部跑完大約 35 分鐘，對話長度接近 50 萬 token。用量少的方案可能跑不完，建議一次只分析一個市場、一個問題。

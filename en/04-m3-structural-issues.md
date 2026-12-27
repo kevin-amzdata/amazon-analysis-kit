@@ -83,7 +83,7 @@
 
 **One sentence:** flag anything listed within 90 days as "new product", and rule out Amazon's automatic new-product lift before crediting ads with its growth.
 
-**Example:** a product listed 40 days ago doubled its sales this month, and off-site ads started in the same month. Amazon gradually shifts new products to their own clicks and sales during this period, and that lifts them with or without ads. So the doubling can't be credited straight to ads.
+**Example:** a product listed 40 days ago doubled its sales this month, and off-Amazon ads started in the same month. Amazon gradually shifts new products to their own clicks and sales during this period, and that lifts them with or without ads. So the doubling can't be credited straight to ads.
 
 **Rules:**
 - Flag "new product" for anything listed within the last 90 days (Amazon's "New Release" badge looks at the first 90 days).

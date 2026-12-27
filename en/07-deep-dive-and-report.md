@@ -47,9 +47,9 @@
 **One sentence:** write something for all seven areas. If one doesn't apply, write one line saying why.
 
 1. **On-Amazon ads:** campaigns, search terms, targeting, brand defense (module 2).
-2. **Off-site ads:** the DEMO result per market, each campaign's landing, unseen flows (module 4). Unseen flows are sales your data can't see, such as orders won by another seller on your listing.
-3. **What ads really brought:** side effects and spillovers between on-Amazon and off-site, good and bad. The focus is what ads actually brought. This area doesn't judge whether ROAS is high or low.
-   - For example: did off-site lift organic sales? Did on-Amazon ads take clicks from your own organic listing?
+2. **Off-Amazon ads:** the DEMO result per market, each campaign's landing, unseen flows (module 4). Unseen flows are sales your data can't see, such as orders won by another seller on your listing.
+3. **What ads really brought:** side effects and spillovers between on-Amazon and off-Amazon ads, good and bad. The focus is what ads actually brought. This area doesn't judge whether ROAS is high or low.
+   - For example: did off-Amazon ads lift organic sales? Did on-Amazon ads take clicks from your own organic listing?
    - Go through module 2's checklist item by item.
    - Organic orders set off by ads stay in unallocated. Don't split them across ads yourself (module 1 section 15).
 4. **Business:** revenue, margin, stock and stockouts, price, Buy Box, other sellers on your listings.
@@ -136,7 +136,7 @@
 
 **One sentence:** before the final report, go through every finding with the user. Business first, ads second.
 
-**Example:** the top finding might be "Japan was out of stock 12 days, about 300,000 in lost sales", and only second "Google brand-term off-site ROAS 3.1 (DEMO estimate)".
+**Example:** the top finding might be "Japan was out of stock 12 days, about 300,000 in lost sales", and only second "Google brand-term off-Amazon ROAS 3.1 (DEMO estimate)".
 
 **List all areas:**
 - Business status (revenue, margin, vs normal)
@@ -145,7 +145,7 @@
 - Price and promotions
 - Buy Box and other sellers
 - On-Amazon ads
-- Off-site ads
+- Off-Amazon ads
 - What ads really brought
 - Markets and outside events
 - Patterns worth copying
@@ -173,7 +173,7 @@
   - Markets
   - Which revenue is counted: only your own sales; other sellers on your listing and out-of-scope markets aren't
   - Currency and tax
-  - Which on-Amazon ad types, which off-site campaigns
+  - Which on-Amazon ad types, which off-Amazon campaigns
   - Which weeks define "normal"
   - Margin definition
   - Where the chances come from
@@ -186,7 +186,7 @@
 7. **Action list, and how to check whether each one worked.**
 8. **Numbers to watch each week**, only ones the reader can act on.
 9. **The answer to the original question.**
-10. **Off-site ads:** the DEMO result and its accuracy note, shown on its own, never added to the four revenue parts. Leave out if module 4 wasn't used; write "off-site not assessed this time".
+10. **Off-Amazon ads:** the DEMO result and its accuracy note, shown on its own, never added to the four revenue parts. Leave out if module 4 wasn't used; write "off-Amazon ads not assessed this time".
 11. **Next 13 weeks:** scenarios and triggers, with the tree.
 12. **Data wish list**, ordered by how many conclusions each item would firm up.
 13. **Method and limits:**
@@ -195,14 +195,14 @@
     - How sure each section is
     - **Errors that changed a conclusion** (before, after, why). Smaller fixes are in the analysis log.
 14. **Terms.**
-- **Appendix:** every data table (four revenue parts, off-site (DEMO), products, ad types, stockouts, Buy Box, new products, prices, decision option ranges), each with scope and units.
+- **Appendix:** every data table (four revenue parts, off-Amazon ads (DEMO), products, ad types, stockouts, Buy Box, new products, prices, decision option ranges), each with scope and units.
 - **Revision history.**
 
 ### 9.2 "If asked" at the end of every section
 
 **One sentence:** think ahead about what readers will ask.
 
-**Example:** "Q: Where does the 1.9 off-site ROAS come from? A: it comes from the Off-Amazon Attribution Recovery Model DEMO: sales from units bought on Amazon within 14 days of a Google ad click, divided by spend. How we know: Google clicks that reached Amazon × the search ad benchmark × average price per unit. Ruled out: nothing; the DEMO gives only a rough estimate. Not ruled out yet: people who would have bought anyway, so it can't be added to the four revenue parts; accuracy is 4 in 10 right on a simulated test, tested on simulated data only."
+**Example:** "Q: Where does the 1.9 off-Amazon ROAS come from? A: it comes from the Off-Amazon Attribution Recovery Model DEMO: sales from units bought on Amazon within 14 days of a Google ad click, divided by spend. How we know: Google clicks that reached Amazon × the search ad benchmark × average price per unit. Ruled out: nothing; the DEMO gives only a rough estimate. Not ruled out yet: people who would have bought anyway, so it can't be added to the four revenue parts; accuracy is 4 in 10 right on a simulated test, tested on simulated data only."
 
 **Each question has five parts:** the likely question, a one-sentence answer, how we know, what was ruled out, what wasn't (with the most likely direction).
 

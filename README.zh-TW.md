@@ -1,6 +1,6 @@
 # 給 Claude 用的 Amazon 數據分析套件
 
-> **2026 年 12 月更新：** 站外模組改用「[站外還原模型 DEMO 版](https://github.com/kevin-amzdata/offsite-restore-model-demo)」；營收拆帳改成四塊，不再分配間接效果。
+> **2026 年 12 月更新：** 站外模組改用「[站外還原模型 DEMO 版](https://github.com/kevin-amzdata/off-amazon-attribution-recovery-model-demo)」；營收拆帳改成四塊，不再分配間接效果。
 
 一套規則，讓 Claude Project 變成一個嚴謹的 Amazon 數據分析師。你上傳自己的報表，Claude 幫你算出營收為什麼變了、站內廣告到底帶來了什麼、接下來該做什麼。
 
@@ -42,7 +42,7 @@
 
 **準度：** 「準」是指估計落在正確答案上下 25% 以內，例如正確答案是 100 件，估 75 到 125 件就算準。同一份模擬考卷（1,500 間模擬的店、3,480 題，每題都有標準答案），直接照 Amazon 給的數字 10 題對 2 題，DEMO 對 4 題。一題就是一間店的一個市場。DEMO 是很早期的簡化版，完整版沒有公開，同一份考卷 10 題對 7 到 8 題。目前都只在模擬資料上驗證過，還沒有真實帳戶的驗證。
 
-**怎麼用：** 這個程式庫裡沒有 DEMO 的檔案。請到 [DEMO 的程式庫](https://github.com/kevin-amzdata/offsite-restore-model-demo) 下載，把 `demo.py`、`rates_demo.csv`、它的 README，和你自己的 `campaigns.csv`、`daily.csv` 一起上傳到同一個 Project，再請 Claude 照 DEMO 的 README 跑。詳細步驟在 `05-m4-off-site-impact.md` 第 3 節。
+**怎麼用：** 這個程式庫裡沒有 DEMO 的檔案。請到 [DEMO 的程式庫](https://github.com/kevin-amzdata/off-amazon-attribution-recovery-model-demo) 下載，把 `demo.py`、`rates_demo.csv`、它的 README，和你自己的 `campaigns.csv`、`daily.csv` 一起上傳到同一個 Project，再請 Claude 照 DEMO 的 README 跑。詳細步驟在 `05-m4-off-site-impact.md` 第 3 節。
 
 ---
 

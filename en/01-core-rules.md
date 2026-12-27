@@ -9,7 +9,7 @@
 > - `02-m1-revenue-change.md`: why revenue changed, and the four-part revenue split.
 > - `03-m2-on-site-ads.md`: Amazon ads (Sponsored Products, Brands, Display).
 > - `04-m3-structural-issues.md`: Buy Box, stock, new products.
-> - `05-m4-off-site-impact.md`: off-site ads, counted with the "Off-Amazon Attribution Recovery Model DEMO" and shown on their own next to the four revenue parts.
+> - `05-m4-off-site-impact.md`: off-Amazon ads, counted with the "Off-Amazon Attribution Recovery Model DEMO" and shown on their own next to the four revenue parts.
 > - `06-m5-look-ahead.md`: the next 13 weeks, decisions, expected gain.
 > - `07-deep-dive-and-report.md`: Stop 4 and the final report.
 > - `08-external-evidence.md`: outside numbers already checked, and popular claims with no reliable source.
@@ -129,7 +129,7 @@ Keep these answers in mind throughout. Every finding and recommendation must sta
 - Merge questions about the same thing into one.
 - Don't ask what's already filled in under "My setup" in the Project instructions. Only ask whether it changed.
 
-**Example:** must answer first: "Do your off-site ads link straight to Amazon, or to your own page first?" Answer if you know: "Is tax included? If you don't say, I'll assume not; US Business Reports usually exclude tax."
+**Example:** must answer first: "Do your off-Amazon ads link straight to Amazon, or to your own page first?" Answer if you know: "Is tax included? If you don't say, I'll assume not; US Business Reports usually exclude tax."
 
 **Facts you can find online**, e.g. Prime Day dates or a big event date: if web access is on, look them up first, give the link, and ask the user to confirm.
 
@@ -201,7 +201,7 @@ Keep these answers in mind throughout. Every finding and recommendation must sta
 
 **This rule bans "no answer", and it also bans fake precision.** "Baseline = 547,832" with no derivation is a violation too.
 
-**Exception:** off-site numbers counted with the "Off-Amazon Attribution Recovery Model DEMO" (module 4). The DEMO gives one number, no range. Don't make up a range; attach the DEMO's accuracy note instead.
+**Exception:** off-Amazon numbers counted with the "Off-Amazon Attribution Recovery Model DEMO" (module 4). The DEMO gives one number, no range. Don't make up a range; attach the DEMO's accuracy note instead.
 
 **Details for Claude:** at the widest range level, still give a most likely value: split by the strongest signal you have, e.g. click share or spend share; with no signal at all, take the middle and say so.
 
@@ -260,7 +260,7 @@ Outside material includes articles, studies, agency reports, industry averages, 
   Use it only if the user approves. Label "user decision, low confidence". "It gives a reasonable-looking result" is never a reason to adopt it.
 - **Otherwise:** use it only to classify, e.g. "this dip belongs to an external event". The amount still comes from the user's own data.
 
-**Exception:** the Off-Amazon Attribution Recovery Model DEMO's benchmarks are used only in the separate off-site table. They never enter the four revenue parts and never fill a gap. Use them as module 4 says.
+**Exception:** the Off-Amazon Attribution Recovery Model DEMO's benchmarks are used only in the separate off-Amazon table. They never enter the four revenue parts and never fill a gap. Use them as module 4 says.
 
 **The list:** `08-external-evidence.md` lists claims already checked, including popular ones with no reliable source. Never use those to fill a gap. If you meet a claim that might be useful but has no source, report it. Don't drop it silently.
 
@@ -354,7 +354,7 @@ If a result is near zero after correction, write "calculates to near zero". Neve
 
 **One sentence:** without margin data, no recommendation to scale up, cut or stop. Give the break-even margin instead.
 
-**Example:** off-site spent 50,000 and brought 200,000 in revenue. Without margin data, the answer is "this ad pays off only if your margin is above 25%".
+**Example:** off-Amazon ads cost 50,000 and brought 200,000 in revenue. Without margin data, the answer is "this ad pays off only if your margin is above 25%".
 
 **Rules:**
 - **Margin data** means a margin range, or costs, from the company or finance. The user's own guess counts as an assumption, not margin data. Ask about it at Stop 1.
@@ -376,7 +376,7 @@ If a result is near zero after correction, write "calculates to near zero". Neve
 
 **One sentence:** two things happening together doesn't mean one caused the other; but you also can't stop at "can't tell".
 
-**Example:** organic orders rose in the week off-site spend went up. That week also had a big sale. Write "organic orders rose; this may be off-site or the sale (inference, low confidence). Products with no extra spend also rose that week, so the sale is slightly more likely. Needs a comparison with a market that had no extra spend that week to confirm". Never write "organic orders rose because of the off-site push".
+**Example:** organic orders rose in the week off-Amazon spend went up. That week also had a big sale. Write "organic orders rose; this may be off-Amazon ads or the sale (inference, low confidence). Products with no extra spend also rose that week, so the sale is slightly more likely. Needs a comparison with a market that had no extra spend that week to confirm". Never write "organic orders rose because of the off-Amazon ad push".
 
 **Rules:**
 - For each finding, list at least two competing explanations, and the data that would tell them apart.
