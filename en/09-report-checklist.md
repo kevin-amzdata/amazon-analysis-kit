@@ -14,10 +14,10 @@
 |---|---|---|
 | Why revenue changed, the four-part revenue split | A1, A2, B1 | A3, B3, C3 |
 | How on-Amazon ads are doing | A1, B1, B2 | B3, A4 |
-| What off-Amazon ads brought to Amazon (counted with the DEMO) | C1; plus C2 for campaigns that go to your own site first | A2 (to work out the average price per unit) |
+| What off-Amazon ads brought to Amazon (counted with the DEMO) | C1, C4; plus C2 for campaigns that go to your own site first | A2 (to work out the average price per unit) |
 | The next 13 weeks | Everything you used from the rows above | The same reports for the same weeks last year |
 
-**Example:** you want to know how many units your Google and Meta ads brought to Amazon. Pull C1. If the Meta ads go to your own site first, add C2. For ROAS, add A2.
+**Example:** you want to know how many units your Google and Meta ads brought to Amazon. Pull C1 and C4. If the Meta ads go to your own site first, add C2. For ROAS, add A2.
 
 ---
 
@@ -70,6 +70,7 @@ All of these are under Measurement & Reporting → Sponsored ads reports → Cre
 | C1 | Daily data for every off-Amazon channel | Google Ads: Campaigns, segmented by Day. Meta: Ads Manager, breakdown by Day. Other channels (TikTok, X, affiliates, email) the same way. | One row per campaign per day: clicks, spend. Also note for each campaign which market it runs in, what kind of ad it is (search, social, video or display), and whether it links straight to Amazon or goes to your own site first. The DEMO needs these (module 4 section 3). |
 | C2 | Bridge page analytics (only for campaigns that go to your own site first) | Google Analytics 4 or your analytics tool | Daily count of clicks on the "Go to Amazon" button, by campaign. |
 | C3 | Unpaid traffic log | Your own notes | Dates and links of influencer posts, press, viral posts. |
+| C4 | Amazon Attribution | Amazon Ads: Measurement & Reporting → Amazon Attribution | Same dates as C1, by campaign, including the "Total units sold" column. Sellers need Brand Registry, and only ad links carrying an Amazon Attribution tag have data. The DEMO needs this (module 4 section 3); it runs without it, but only as a rough reference. |
 
 ---
 

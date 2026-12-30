@@ -260,7 +260,7 @@ Outside material includes articles, studies, agency reports, industry averages, 
   Use it only if the user approves. Label "user decision, low confidence". "It gives a reasonable-looking result" is never a reason to adopt it.
 - **Otherwise:** use it only to classify, e.g. "this dip belongs to an external event". The amount still comes from the user's own data.
 
-**Exception:** the Off-Amazon Attribution Recovery Model DEMO's benchmarks are used only in the separate off-Amazon table. They never enter the four revenue parts and never fill a gap. Use them as module 4 says.
+**Exception:** the Off-Amazon Attribution Recovery Model DEMO's benchmarks and its "× 2" are used only in the separate off-Amazon table. They never enter the four revenue parts and never fill a gap. Use them as module 4 says.
 
 **The list:** `08-external-evidence.md` lists claims already checked, including popular ones with no reliable source. Never use those to fill a gap. If you meet a claim that might be useful but has no source, report it. Don't drop it silently.
 
